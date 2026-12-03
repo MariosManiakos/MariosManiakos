@@ -64,11 +64,6 @@ const Marios Maniakos = {
 <tr>
 <td width="50%" valign="top">
 
-### qonnek
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
 
 <em>✏️ Say this in your own words.</em>
 
@@ -93,9 +88,6 @@ const Marios Maniakos = {
 
 <br/>
 
-**willow**
-
-<em>✏️ What you built and why it matters.</em>
 
 [Explore repository](https://github.com/mariosmaniakos?tab=repositories)
 
