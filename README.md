@@ -84,20 +84,7 @@ const Marios Maniakos = {
 </table>
 
 <details>
-<summary><b><em>✏️ What you built and why it matters.</em></b></summary>
-
-<br/>
-
-
-[Explore repository](https://github.com/mariosmaniakos?tab=repositories)
-
-**Wal-site**
-
-<em>✏️ What you built and why it matters.</em>
-
-[Explore repository](https://github.com/mariosmaniakos?tab=repositories)
-
-</details>
+<summary><b><em>
 
 ---
 
