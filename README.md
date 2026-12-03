@@ -98,8 +98,7 @@ const Marios Maniakos = {
 
 <br/><br/>
 
-<a href="https://heyyappa.com">
-<img src="https://img.shields.io/badge/MEET_YAPPA-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa website" />
+
 </a>
 
 </div>
@@ -198,4 +197,4 @@ const Marios Maniakos = {
 
 </div>
 
-<p align="center"><sub>Marios Maniakos ·
+<p align="center"><sub>Marios Maniakos 
