@@ -6,14 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+mariosmaniakos+%F0%9F%91%8B" width="100%" alt="Animated introduction with four rotating messages" />
 
-<br/>
 
-<a href="https://x.com/your-handle"><img src="https://img.shields.io/badge/X-07050C?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://github.com/mariosmaniakos"><img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://heyyappa.com"><img src="https://img.shields.io/badge/Yappa-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa" /></a>
-<a href="https://junohauz.xyz"><img src="https://img.shields.io/badge/Junohauz-07050C?style=for-the-badge&logoColor=white" alt="Junohauz" /></a>
-
-<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=mariosmaniakos&label=PROFILE+VIEWS&color=C59BFF&style=flat-square" alt="Profile views" />
 
@@ -35,7 +28,7 @@ const Marios Maniakos = {
 
 <em>✏️ Currently surviving the first ntua semesters... .</em>
 
-> nobody owns a fox.
+
 
 ---
 
@@ -226,4 +219,4 @@ const Marios Maniakos = {
 
 </div>
 
-<p align="center"><sub>Marios Maniakos · p>
+<p align="center"><sub>Marios Maniakos ·
