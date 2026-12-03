@@ -212,7 +212,7 @@ const Marios Maniakos = {
 
 <br/>
 
-<a href="https://github.com/mariosmaniakos">GitHub</a> · <a href="https://x.com/your-handle">X</a>
+<a href="https://github.com/mariosmaniakos">GitHub</a> · 
 
 <br/><br/>
 
@@ -226,4 +226,4 @@ const Marios Maniakos = {
 
 </div>
 
-<p align="center"><sub>Marios Maniakos · <a href="https://www.gitskins.com/readme-generator?template=community-not-your-average-readme-40hi">Not Your Average README</a> template by <a href="https://www.gitskins.com/creators/baddiecodes">@baddiecodes</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Marios Maniakos · p>
