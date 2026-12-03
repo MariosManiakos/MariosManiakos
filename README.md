@@ -26,26 +26,14 @@
 ```typescript
 const Marios Maniakos = {
   github: "@mariosmaniakos",
-  role: "✏️ your role",
-  aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
-  currently: "✏️ your currently",
-  interests: [
-    "Consumer Technology",
-    "AI & Creative Technology",
-    "3D Wearable Fashion",
-    "Onchain Products",
-    "Neurotechnology"
+  role: "✏️ Electrical & Computer Engineer @ NTUA",
+  aka: "Marios",
   ],
-  languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English"],
-  philosophy: "Make useful things, then make them fun and fundable."
+  philosophy: "Innovation is the key to..success! Αἰὲν ἀριστεύειν — debugging hardware and software in Athens."
 };
 ```
 
-<em>✏️ A sentence about you and what you do.</em>
-
-<em>✏️ A sentence about you and what you do.</em>
-
-<em>✏️ A sentence about you and what you do.</em>
+<em>✏️ Currently surviving the first ntua semesters... .</em>
 
 > nobody owns a fox.
 
