@@ -25,7 +25,7 @@
 
 ```typescript
 const Marios Maniakos = {
-  github: "@mariosmaniakos",
+  github: "@MariosManiakos",
   role: "✏️ Electrical & Computer Engineer @ NTUA",
   aka: "Marios",
   ],
@@ -65,30 +65,15 @@ const Marios Maniakos = {
 
 ## 03. things i've built
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### claude-cursor-tips-for-creatives
 
 <em>✏️ Say this in your own words.</em>
 
-No terminal required.
 
 <em>✏️ Say this in your own words.</em>
 
-<a href="https://github.com/mariosmaniakos?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
-</a>
 
-</td>
-<td width="50%" valign="top">
 
-### token-slayer
 
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
 
 <em>✏️ Say this in your own words.</em>
 
