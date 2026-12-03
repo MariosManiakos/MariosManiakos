@@ -41,21 +41,6 @@ const Marios Maniakos = {
 
 ## 02. tech & tools
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,bash,git,github,vscode&perline=8&theme=dark" alt="Development tools" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/TypeScript-07050C?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-A66CCD?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Move-C59BFF?style=flat-square&logoColor=07050C" alt="Move" />
-<img src="https://img.shields.io/badge/HTML-07050C?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-A66CCD?style=flat-square&logo=css&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/Shell-C59BFF?style=flat-square&logo=gnubash&logoColor=07050C" alt="Shell" />
-<img src="https://img.shields.io/badge/SQL-07050C?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-
-<br/><br/>
 
 <em>✏️ The tools you reach for, in a sentence.</em>
 
@@ -101,13 +86,6 @@ const Marios Maniakos = {
 </td>
 <td width="50%" valign="top">
 
-### STTH-buildathon
-
-<em>✏️ What you built and why it matters.</em>
-
-<em>✏️ What you built and why it matters.</em>
-
-<em>✏️ What you built and why it matters.</em>
 
 <a href="https://github.com/mariosmaniakos?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
@@ -139,10 +117,6 @@ const Marios Maniakos = {
 ---
 
 ## 04. currently building
-
-<div align="center">
-
-### YAPPA
 
 <em>✏️ Say this in your own words.</em>
 
